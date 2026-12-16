@@ -10,8 +10,8 @@ class WasiLibc < Formula
   head "https://github.com/WebAssembly/wasi-libc.git", branch: "main"
 
   stable do
-    url "https://github.com/WebAssembly/wasi-libc/archive/refs/tags/wasi-sdk-34.tar.gz"
-    sha256 "21bc47f96cf0eb535e532697dce4cdfdbc91f59223bdc00d8495d191888c5fe8"
+    url "https://github.com/WebAssembly/wasi-libc/archive/refs/tags/wasi-sdk-35.tar.gz"
+    sha256 "358520a0c584a4a0312d63fea5d7d3a004b7f9b36bc99a51c94522b40a9480ba"
 
     resource "WASI" do
       # Check the commit hash of `tools/wasi-headers/WASI` from the commit of the tag above.
